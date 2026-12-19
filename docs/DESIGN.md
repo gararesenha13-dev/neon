@@ -1,29 +1,24 @@
 # Design Document - Neon
 
-## Visão
+## Visão do jogo
 Jogo free-to-play que mistura:
-- Liberdade e mundo aberto do GTA
-- Combate rápido e competitividade do Free Fire
-- Estética Neon / Cyberpunk
+- Mundo aberto + liberdade + veículos do **GTA**
+- Combate rápido, verticalidade e competitividade do **Free Fire**
+- Estética **Neon / Cyberpunk**
+- Gráficos no estilo Free Fire (bonitos, coloridos, legíveis)
 - Sensibilidade de tiro e progressão inspirada no Destiny
 
 ## Pilares
-1. **Armas gostosas** — visual bonito, feedback satisfatório, meta forte
-2. **Cidade viva** — ambiente cyberpunk explorável
-3. **Vitória boa e bonita** — partidas que dão vontade de jogar de novo
-4. **Grátis de verdade** — sem pay-to-win
+1. Armas boas e bonitas (visual + feedback)
+2. Cidade viva e explorável
+3. Veículos divertidos (carros, polícia, aviões)
+4. Vitória satisfatória ("gostosa")
+5. Grátis e sem pay-to-win
 
-## Armas (meta inicial)
-- Pistolas
-- SMGs
-- Rifles de assalto
-- Snipers
-- Shotguns
-- Armas especiais / energy (neon)
-
-Meta branca / forte: armas com identidade visual clara e balanceamento cuidadoso.
-
-## Cidade
-- Estilo cyberpunk / neon
-- Ruas, prédios altos, letreiros neon, veículos
-- Áreas de drop e combate estilo BR
+## Pastas de assets
+- `assets/weapons` → armas
+- `assets/vehicles` → carros, polícia, aviões
+- `assets/city` → prédios, casas, cidade
+- `assets/textures` → texturas bonitas
+- `assets/characters` → personagens
+- `assets/props` → objetos diversos

@@ -1,27 +1,29 @@
-# Cidade / Ambiente - Neon
+# Cidade / Prédios / Casas - Neon
 
-## Fontes recomendadas (CC0)
+## Fontes principais (CC0)
 
 ### Kenney
-- City Kit (Suburban / Roads / Commercial / Industrial)
+- City Kit Suburban
+- City Kit Commercial
+- City Kit Industrial
+- City Kit Roads
 - Modular Buildings
-Site: https://kenney.nl/assets
+https://kenney.nl/assets
 
 ### Quaternius
-- Downtown City MegaKit
-- Modular Sci-Fi Megakit
-- Sci-Fi Essentials Kit
-Site: https://quaternius.com
+- Downtown City MegaKit (muito bom pra cidade grande)
+- Modular Sci-Fi Megakit (estilo cyberpunk)
+- Medieval Village (se precisar de contraste)
+https://quaternius.com
 
 ### Poly Haven
-- Props realistas + HDRIs para iluminação neon
+- Props e modelos realistas + HDRIs pra iluminação neon
 https://polyhaven.com/models
 
-### Outros
-- KayKit (também bom para cidade modular)
-
-## Estilo desejado
+## O que colocar aqui
 - Prédios altos com letreiros neon
-- Ruas molhadas refletindo luzes
-- Veículos cyberpunk
-- Áreas de combate abertas + edifícios para verticalidade (estilo Free Fire + GTA)
+- Casas / residenciais
+- Ruas e calçadas
+- Pontes, postes, placas
+- Áreas abertas pra battle royale
+- Interiores básicos

@@ -2,27 +2,35 @@
 
 **Jogo estilo GTA + Free Fire com tema Neon / Cyberpunk**
 
-Projeto colaborativo (Grok + outras IAs).
-
-## Conceito
-- Mundo aberto (estilo GTA)
-- Battle Royale / combate rápido (estilo Free Fire)
-- Tema Neon / Cyberpunk
+- Mundo aberto e liberdade (GTA)
+- Combate rápido e competitividade (Free Fire)
+- Gráficos estilo Free Fire (bonito, colorido, neon)
+- Peso e sensação de mundo aberto estilo GTA
 - Grátis
 - Meta forte
 - Vitória boa e bonita
-- Gráficos de qualidade
-- Inspiração em Destiny (gunplay e loot)
 
-## Status atual
-- [x] Pesquisa de assets grátis e seguros
-- [x] Estrutura inicial do repositório
-- [ ] Escolha da engine (Unity / Godot / etc.)
-- [ ] Importação dos modelos 3D
-- [ ] Sistemas de jogo
+## Estrutura do projeto
 
-## Assets
-Veja a pasta `assets/` para lista de armas e cidade com links diretos de fontes confiáveis (CC0 / free commercial).
+```
+neon/
+├── assets/
+│   ├── weapons/          # Armas (pistolas, rifles, SMGs, snipers, energy...)
+│   ├── vehicles/         # Carros normais, carros de polícia, aviões, etc.
+│   ├── city/             # Prédios, casas, ruas, cidade
+│   ├── textures/         # Texturas bonitas (PBR, neon, etc.)
+│   ├── characters/       # Personagens
+│   └── props/            # Props diversos
+├── docs/                 # Documentação e design
+└── src/                  # Código do jogo (quando a engine for definida)
+```
 
-## Como contribuir
-Trabalhe apenas neste repositório.
+## Status
+- [x] Estrutura de pastas criada
+- [x] Listas de assets grátis e de qualidade organizadas
+- [ ] Download e importação dos modelos 3D
+- [ ] Escolha da engine
+- [ ] Código do jogo
+
+## Fontes de assets (seguras e de qualidade)
+Kenney (CC0) • Quaternius (CC0) • Poly Haven (CC0) • Vinish.dev • ambientCG
