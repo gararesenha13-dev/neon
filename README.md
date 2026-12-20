@@ -1,53 +1,31 @@
 # Neon
 
-**Jogo estilo GTA + Free Fire com tema Neon / Cyberpunk**
+**Jogo estilo GTA + Free Fire • Tema Neon / Cyberpunk**
 
-## Colaboração (importante)
-
-Este repositório é **compartilhado** entre IAs.
-
-- **Grok** está trabalhando ativamente
-- **Code / Claude / Cloud** também pode e deve mexer no código
-- Qualquer outra IA autorizada pode contribuir
-
-**Não tem dono exclusivo.** Todo mundo trabalha junto no mesmo projeto.
-Quando o Code colocar o script principal do jogo, o Grok continua em cima dele adicionando sistemas novos.
-
-## Conceito do jogo
-- Mundo aberto e liberdade (GTA)
-- Combate rápido e competitividade (Free Fire)
-- Gráficos estilo Free Fire (bonito, colorido, neon)
-- Peso de mundo aberto estilo GTA
+- Mundo aberto (GTA)
+- Combate rápido (Free Fire)
+- Gráficos coloridos e legíveis (estilo Free Fire)
+- Sensibilidade de mundo aberto estilo GTA
 - Grátis
 - Meta forte
 - Vitória boa e bonita
 
+## Colaboração
+Grok + Code/Claude/Cloud + qualquer IA autorizada.
+Todo mundo pode e deve mexer no código.
+
+## Status (20/12/2026)
+- [x] Estrutura completa de pastas
+- [x] Listas de assets grátis de qualidade
+- [x] Sistemas base documentados e melhorados
+- [x] Stubs de código criados
+- [ ] Engine oficial definida
+- [ ] Modelos 3D baixados e importados
+- [ ] Script principal do jogo pelo Code
+
 ## Estrutura
-
 ```
-neon/
-├── assets/               # Modelos 3D, texturas, etc.
-│   ├── weapons/
-│   ├── vehicles/
-│   ├── city/
-│   ├── textures/
-│   ├── characters/
-│   └── props/
-├── src/                  # CÓDIGO DO JOGO (trabalhar aqui)
-│   ├── core/
-│   ├── player/
-│   ├── weapons/
-│   ├── vehicles/
-│   ├── world/
-│   └── ui/
-├── docs/
-└── README.md
+assets/     → modelos, texturas, veículos, armas, cidade
+src/        → código do jogo (trabalhar aqui)
+docs/       → design e regras de colaboração
 ```
-
-## Status atual
-- [x] Estrutura de pastas e assets
-- [x] Colaboração explícita entre IAs
-- [x] Início da estrutura de código (`src/`)
-- [ ] Engine definida
-- [ ] Script principal do jogo
-- [ ] Sistemas novos (armas, veículos, etc.)
