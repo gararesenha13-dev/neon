@@ -1,25 +1,36 @@
-# Veículos - Neon
+# Veículos - Neon (Carros bonitos)
 
-## Carros normais + Carros de Polícia + Aviões
+## Melhores packs grátis e de qualidade (CC0)
 
-### Kenney (CC0 - recomendado)
-- Car Kit: https://kenney.nl/assets/car-kit
-- City Kit (tem veículos)
-- Vehicle packs diversos no site https://kenney.nl/assets
+### 1. Kenney Car Kit (RECOMENDADO - 40+ modelos)
+- **Link oficial:** https://kenney.nl/assets/car-kit
+- **itch.io:** https://kenney-assets.itch.io/car-kit
+- Contém: carros normais, esportivos, vans, ambulância, caminhões, karts, etc.
+- Formatos: FBX, GLB/glTF, OBJ
+- Licença: CC0 (pode usar comercialmente sem crédito)
+- Estilo: low-poly limpo e colorido (combina com Free Fire + neon)
 
-### Quaternius (CC0)
-- Cars Pack
-- Animated Tanks Pack (se quiser militar)
-- Vehicles em geral: https://quaternius.com
+### 2. Quaternius Cars Pack
+- Tem carro normal, sports car, SUV, táxi e **carro de polícia**
+- Link: https://quaternius.com (procure "Cars")
+- Ou: https://quaternius.itch.io/lowpoly-cars
+- Formatos: FBX, OBJ, Blend, GLB em alguns mirrors
+- Licença: CC0
 
-### Outros bons
-- Sketchfab: procure "low poly car", "police car", "airplane" + filter Downloadable + CC0/CC-BY
-- itch.io free vehicle packs
+### 3. Outros bons
+- Poly Pizza / mirrors do Quaternius Cars Bundle (GLB prontos)
+- Sketchfab: filtre por "low poly car" + Downloadable + CC0
 
-## Categorias desejadas
-- Carros civis (sedan, hatch, esportivo)
-- Carros de polícia
-- Motos
-- Caminhões / vans
-- Aviões / helicópteros (estilo GTA)
-- Veículos cyberpunk / futuristas (neon)
+## Como usar
+1. Baixe o ZIP do Kenney Car Kit
+2. Extraia os arquivos .glb ou .fbx
+3. Coloque dentro da pasta:
+   `assets/vehicles/models/`
+4. Importe na engine (Godot / Unity / etc.)
+
+## Prioridade pro Neon
+- Carros civis coloridos
+- Carro de polícia
+- Carros esportivos
+- Vans / utilitários
+- Depois: aviões e helicópteros
