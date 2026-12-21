@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+<title>Neon Coast</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#0a0a12;color:#eee;font-family:system-ui,sans-serif;overflow:hidden}
+canvas{display:block}
+#ui{position:fixed;inset:0;pointer-events:none;z-index:10}
+#hud{position:absolute;left:16px;bottom:16px;display:flex;flex-direction:column;gap:6px}
+.bar{width:180px;height:14px;background:#111a;border:1px solid #0ff3;border-radius:4px;overflow:hidden}
+.bar>i{display:block;height:100%;background:linear-gradient(90deg,#0ff,#f0f);transition:width .2s}
+#ammo{font-size:20px;font-weight:700;color:#0ff;text-shadow:0 0 8px #0ff}
+#wanted{position:absolute;top:16px;right:16px;font-size:28px;color:#f06;text-shadow:0 0 12px #f06;letter-spacing:4px}
+#msg{position:absolute;top:20%;left:50%;transform:translateX(-50%);font-size:22px;color:#fff;text-shadow:0 0 10px #0ff;opacity:0;transition:opacity .4s;text-align:center}
+#msg.show{opacity:1}
+#minimap{position:absolute;right:16px;bottom:16px;width:140px;height:140px;border:2px solid #0ff6;border-radius:8px;background:#0008}
+#pause{position:absolute;inset:0;background:#000c;display:none;align-items:center;justify-content:center;flex-direction:column;gap:20px;pointer-events:auto}
+#pause h1{font-size:48px;color:#0ff;text-shadow:0 0 20px #0ff}
+button{pointer-events:auto;padding:12px 28px;font-size:16px;background:#0ff2;border:1px solid #0ff;color:#fff;border-radius:6px;cursor:pointer}
+button:hover{background:#0ff4}
+</style>
+</head>
+<body>
+<div id="ui">
+  <div id="hud">
+    <div class="bar" title="Vida"><i id="hp" style="width:100%;background:linear-gradient(90deg,#0f8,#0f0)"></i></div>
+    <div class="bar" title="Colete"><i id="armor" style="width:0%;background:linear-gradient(90deg,#08f,#0ff)"></i></div>
+    <div id="ammo">-- / --</div>
+  </div>
+  <div id="wanted"></div>
+  <div id="msg"></div>
+  <canvas id="minimap" width="140" height="140"></canvas>
+  <div id="pause">
+    <h1>NEON COAST</h1>
+    <button onclick="togglePause()">Continuar</button>
+  </div>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>/*@@LIBS@@*/</script>
+<script>
+const ASSETS = {
